@@ -287,3 +287,26 @@ work unless they have been implemented and verified in this repository.
 
 Add the license and ownership terms applicable to this project before
 publishing or redistributing it.
+
+## Live Deployment
+
+- **Frontend:** https://telecom-customer-churn-prediction-ekzfjqe3t8ee8h6gxvrfwy.streamlit.app/
+- **Backend API:** https://telecom-customer-churn-prediction-21h18zlqc-me-e6d9.vercel.app/
+- **API Documentation:** https://telecom-customer-churn-prediction-21h18zlqc-me-e6d9.vercel.app/docs
+
+## Deployment Architecture
+
+- Frontend: Streamlit Cloud
+- Backend: FastAPI on Vercel
+- Database: PostgreSQL (Supabase)
+- Machine Learning: Scikit-learn
+- Explainability: SHAP
+- Version Control: GitHub
+
+## Features
+
+- User registration and login
+- Customer churn prediction
+- Churn probability and risk classification
+- SHAP-based model explainability
+- Prediction history
