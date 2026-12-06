@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+wheelhouse/
+wheelhouse_backup/
+.env
+.ipynb_checkpoints/
+.vscode/
+
+app/backend/main_backup.py
+
+app/backend/main_before_table_fix.py

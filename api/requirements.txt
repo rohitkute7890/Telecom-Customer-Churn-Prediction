@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
+scipy
+shap
+joblib
+sqlalchemy
+psycopg[binary]
+python-jose[cryptography]
+bcrypt
+python-dotenv
+python-multipart
